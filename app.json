@@ -1,0 +1,20 @@
+{
+  "name": "password-auditor-api",
+  "description": "Reusable breach-check API: HIBP Pwned Passwords, XposedOrNot, and recency-weighted account history, gated by per-project API keys.",
+  "repository": "https://github.com/YOUR_GITHUB_USERNAME/password-auditor-api",
+  "keywords": ["python", "flask", "security"],
+  "env": {
+    "API_KEYS": {
+      "description": "Comma-separated API keys, one per project that will call this service. Leave blank to run open, no auth.",
+      "required": false
+    },
+    "ALLOWED_ORIGINS": {
+      "description": "Comma-separated origins allowed to call this from a browser.",
+      "value": "*",
+      "required": false
+    }
+  },
+  "buildpacks": [
+    { "url": "heroku/python" }
+  ]
+}
